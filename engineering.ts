@@ -1,0 +1,1 @@
+export const SYSTEMS_ENGINEERING = `Systems engineering: identify constraints, interfaces, trade-offs, units, failure modes, test criteria, and uncertainty. Connect computing, mathematics, physics, electronics, mechanics and control engineering; use calculations and simulations where appropriate and clearly distinguish verified facts from hypotheses.`;

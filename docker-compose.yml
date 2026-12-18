@@ -1,0 +1,9 @@
+services:
+  jarvis:
+    build: .
+    ports: ["3000:3000"]
+    env_file: [.env.local]        # copy .env.example to .env.local and add keys (or leave empty to use the offline helper)
+    volumes: ["jarvis-data:/data"]
+    restart: unless-stopped
+volumes:
+  jarvis-data:

@@ -1,0 +1,7 @@
+{
+  "appId": "app.jarvis.assistant",
+  "appName": "Tony",
+  "webDir": "public",
+  "server": { "url": "https://YOUR-DEPLOYED-DOMAIN.vercel.app", "cleartext": false },
+  "android": { "allowMixedContent": false }
+}
